@@ -1,14 +1,14 @@
 # 🎓 Studix — Учись. Развивайся. Достигай.
 
-\<p align="center">
-&#x20; \<img src="assets/studix-banner.png" alt="Studix banner" width="100%">
-\</p>
+![Studix Banner](assets/studix-banner.png)
 
-\<h3 align="center">   📚 Современное учебное приложение для учеников 7–9 классов \</h3>
+### 📚 Современное учебное приложение для учеников 7–9 классов
 
-\<p align="center">   \<b>Инженерный лицей НГТУ · Новосибирск\</b> \</p>
+**Инженерный лицей НГТУ · Новосибирск**
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android\&logoColor=white)">   \<img src="[https://img.shields.io/badge/React_Native-2026-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React_Native-2026-61DAFB?logo=react\&logoColor=black)">   \<img src="[https://img.shields.io/badge/Expo-Framework-000020?logo=expo](https://img.shields.io/badge/Expo-Framework-000020?logo=expo)">   \<img src="[https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript&logoColor=black](https://img.shields.io/badge/Language-JavaScript-F7DF1E?logo=javascript\&logoColor=black)"> \</p>
+---
+
+**🟢 Android** · **⚛️ React Native** · **🚀 Expo** · **💛 JavaScript**
 
 ---
 
@@ -34,32 +34,32 @@
 
 Здесь будут размещены скриншоты Studix:
 
-| Главный экран            | Каталог предметов  |
-| ------------------------ | ------------------ |
+| Главный экран | Каталог предметов |
+|---|---|
 | Скриншот главного экрана | Скриншот предметов |
 
-| Тестирование   | Лаборатория          |
-| -------------- | -------------------- |
+| Тестирование | Лаборатория |
+|---|---|
 | Скриншот теста | Скриншот лаборатории |
 
 ## 🏗️ История разработки
 
 Проект развивается в нескольких версиях.
 
-| Версия     | Этап                                            |
-| ---------- | ----------------------------------------------- |
-| Studix 1.0 | Первый релиз — MVP                              |
-| Studix 2.0 | Обновление интерфейса и расширение возможностей |
-| Studix 3.0 | Следующий этап развития проекта                 |
+| Версия | Этап |
+|---|---|
+| 🎓 Studix 1.0 | Первый релиз — MVP |
+| 🚀 Studix 2.0 | Обновление интерфейса и расширение возможностей |
+| 🔮 Studix 3.0 | Следующий этап развития проекта |
 
 *Подробности изменений каждой версии будут дополнены по мере документирования релизов.*
 
 ## 🛠️ Технологии
 
-- React Native
-- Expo
-- JavaScript
-- EAS Build
+- ⚛️ React Native
+- 🚀 Expo
+- 💛 JavaScript
+- 📦 EAS Build
 
 ## 🎯 Цель проекта
 
@@ -75,8 +75,6 @@ Studix стремится объединить учебные материалы
 
 ---
 
-\<p align="center">
-&#x20; \<b>🎓 Studix — учись умнее!\</b>
-&#x20; \<br>
-&#x20; Учись. Развивайся. Достигай.
-\</p>
+### 🎓 Studix — учись умнее!
+
+**Учись. Развивайся. Достигай.**
